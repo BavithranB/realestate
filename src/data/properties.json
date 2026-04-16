@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Skyline Crown Residences",
+    "price": "₹ 23.5 Cr",
+    "location": "BKC, Mumbai",
+    "tag": "sale",
+    "image": "https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 2,
+    "title": "Auric Bay Penthouse",
+    "price": "₹ 7.5 Lakh / month",
+    "location": "Worli Sea Face, Mumbai",
+    "tag": "rent",
+    "image": "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 3,
+    "title": "Parkline Executive Suites",
+    "price": "₹ 11.9 Cr",
+    "location": "Gachibowli, Hyderabad",
+    "tag": "sale",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 4,
+    "title": "The Meridian Lofts",
+    "price": "₹ 2.25 Lakh / month",
+    "location": "Indiranagar, Bengaluru",
+    "tag": "rent",
+    "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 5,
+    "title": "Ivory Crest Villas",
+    "price": "₹ 18.2 Cr",
+    "location": "Golf Course Road, Gurugram",
+    "tag": "sale",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 6,
+    "title": "Opal Tower Apartments",
+    "price": "₹ 1.45 Lakh / month",
+    "location": "New Town, Kolkata",
+    "tag": "rent",
+    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+  }
+]
